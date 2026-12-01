@@ -1,10 +1,7 @@
-
 import pandas as pd
-
 # Load original and cleaned datasets
 original_df = pd.read_csv("dataset/Sample - Superstore.csv", encoding="latin1")
 cleaned_df = pd.read_csv("output/cleaned_superstore.csv")
-
 # Create data quality report
 report = {
     "Metric": [
@@ -34,11 +31,8 @@ report = {
 }
 
 report_df = pd.DataFrame(report)
-
 # Save report
 report_df.to_csv("output/data_quality_report.csv", index=False)
-
 print("\nDATA QUALITY REPORT")
 print(report_df.to_string(index=False))
-
 print("\nData quality report saved successfully!")
