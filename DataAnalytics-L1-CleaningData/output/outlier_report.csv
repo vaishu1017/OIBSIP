@@ -1,0 +1,5 @@
+Column,Lower Limit,Upper Limit,Outlier Count,Decision
+sales,-271.71000000000004,498.93,1167,Retained and flagged for review
+quantity,-2.5,9.5,170,Retained and flagged for review
+discount,-0.30000000000000004,0.5,856,Retained and flagged for review
+profit,-39.724125,70.816875,1881,Retained and flagged for review
